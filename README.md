@@ -2,12 +2,25 @@
 
 仿 Chrome 浏览器「断网小恐龙」的桌面小游戏，**纯 Java Swing 实现**：不依赖任何第三方库，也没有一张图片素材——恐龙、仙人掌、小鸟、云朵、地面纹理全部由代码用矩形绘制，所以源码可以随便拷、随便改。
 
+> **关于仓库版本**：GitHub 仓库里没有 `jre` 文件夹（约 100MB 的运行时二进制，不适合进仓库）。克隆后请先安装 JDK 17+（或把一份 JRE 放进 `jre` 目录），再双击 `run.bat`；装了 JDK 后也可以直接 `java -jar build\dino-runner.jar`。
+> 如果不想装 Java，本地那份带 `jre` 的完整包运行体验是零配置的。
+
+## 游戏截图
+
+| 待机 | 奔跑 |
+| --- | --- |
+| ![待机](screenshots/screenshot-1-ready.png) | ![奔跑](screenshots/screenshot-2-run.png) |
+
+| 跳过仙人掌 | 撞车结算 |
+| --- | --- |
+| ![跳跃](screenshots/screenshot-3-jump.png) | ![结算](screenshots/screenshot-4-over.png) |
+
 ---
 
 ## 一、怎么运行
 
 **方式 1（推荐，零配置）**：双击 `run.bat`。
-项目里已经带了一份免安装的 JRE（`jre` 文件夹），电脑上不用装 Java 也能直接玩。
+本地发行包里已经带了一份免安装的 JRE（`jre` 文件夹），电脑上不用装 Java 也能直接玩。
 
 **方式 2（命令行）**：
 
@@ -54,13 +67,14 @@ DinoRunner/
 ├─ build/
 │   ├─ classes/            编译产物（.class）
 │   └─ dino-runner.jar     可执行 jar（Main-Class: Main）
-├─ jre/                    免安装 JRE 17（只想跑游戏时用，装了 JDK 可删）
+├─ jre/                    免安装 JRE 17（仅本地发行包附带，仓库里没有；装了 JDK 可删）
 ├─ run.bat                 一键启动
 ├─ build.bat               一键重新编译（需要 JDK）
-├─ screenshot-1-ready.png  待机画面
-├─ screenshot-2-run.png    奔跑画面
-├─ screenshot-3-jump.png   跳过仙人掌
-├─ screenshot-4-over.png   Game Over 结算
+├─ screenshots/
+│   ├─ screenshot-1-ready.png  待机画面
+│   ├─ screenshot-2-run.png    奔跑画面
+│   ├─ screenshot-3-jump.png   跳过仙人掌
+│   └─ screenshot-4-over.png   Game Over 结算
 └─ README.md
 ```
 
